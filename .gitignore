@@ -1,0 +1,52 @@
+# ============================================================
+# GitHub Publishing .gitignore for world.execute(me); GPU MV
+# ============================================================
+
+# 1. Large rendered videos & source archives (exceed GitHub 100 MB limit; publish via Releases)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.zip
+*.7z
+*.tar.gz
+
+# 2. Copyrighted audio files (users supply their own local Mili MP3)
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# 3. Python caches, virtual environments & precomputed audio feature caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.audio_features_*.npz
+
+# 4. Logs, runtime reports & delivery manifests
+*.log
+playback_report.json
+playback_final_report.json
+delivery_manifest.json
+DELIVERY_REPORT.md
+
+# 5. Redundant nested backup & audit/review frame dumps
+/world_execute_me/
+delivery_review/
+audit_frames/
+audit_final/
+
+# 6. Root-level loose debug screenshots (keep assets/, 参考图/, and docs/images/ tracked!)
+/*.png
+/*.jpg
+/*.jpeg
+
+# 7. Deprecated asset & local machine editor configs
+assets/walk_reference_v1.png
+world_execute_me.code-workspace
+.vscode/
+.DS_Store
+Thumbs.db
